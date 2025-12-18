@@ -1,0 +1,80 @@
+ [ {
+        "id": 1,
+        "name": "Tapado de Piel",
+        "price": 68,
+        "category": "abrigos",
+        "cardimg": "./IMG/abrigodepiel.png",
+        "descripcion": "Un tapado de piel suave y elegante, ideal para los días fríos. Combina calidez y estilo en una prenda clásica que realza cualquier outfit de invierno."
+    },
+    {
+        "id": 2,
+        "name": "Canguro",
+        "price": 72,
+        "category": "abrigos",
+        "cardimg": "./IMG/canguro.png",
+        "descripcion": "Canguro cómodo y versátil, perfecto para usar todos los días. Su diseño práctico y abrigado lo convierte en una prenda ideal para el invierno o entretiempo."
+    },
+    {
+        "id": 3,
+        "name": "Tapado de Algodon",
+        "price": 65,
+        "category": "abrigos",
+        "cardimg": "./IMG/tapadodealgodon.png",
+        "descripcion": "Tapado liviano de algodón, pensado para ofrecer abrigo sin perder comodidad. Su textura suave y diseño moderno lo vuelven una opción ideal para el uso diario."
+    },
+    {
+        "id": 4,
+        "name": "Campera",
+        "price": 85,
+        "category": "abrigos",
+        "cardimg": "./IMG/campera.png",
+        "descripcion": "Campera clásica con excelente terminación y gran resistencia al frío. Ideal para quienes buscan una prenda abrigada y duradera para la temporada."
+    },
+    {
+        "id": 5,
+        "name": "Sueter de Navidad",
+        "price": 92,
+        "category": "abrigos",
+        "cardimg": "./IMG/tapadonavidad.png",
+        "descripcion": "Suéter festivo de Navidad, con tejido cálido y diseño alegre para celebrar la temporada. Perfecto para reuniones, fiestas y looks temáticos."
+    },
+    {
+        "id": 6,
+        "name": "Parka",
+        "price": 124,
+        "category": "abrigos",
+        "cardimg": "./IMG/parka.png",
+        "descripcion": "Parka de alta protección contra el frío, con diseño moderno y cómodo. Incluye materiales resistentes que aseguran abrigo máximo en días de bajas temperaturas."
+    },
+    {
+        "id": 7,
+        "name": "Campera de Cuero",
+        "price": 84,
+        "category": "abrigos",
+        "cardimg": "./IMG/camperadecuero.png",
+        "descripcion": "Campera de cuero con estilo urbano y resistente. Una prenda clásica que combina actitud y calidad, ideal para completar cualquier look moderno."
+    },
+    {
+        "id": 8,
+        "name": "Saquito de lanilla",
+        "price": 25,
+        "category": "abrigos",
+        "cardimg": "./IMG/saquitodelana.png",
+        "descripcion": "Saquito de lanilla suave y liviano, perfecto para media estación. Su diseño delicado y cómodo lo convierte en una prenda ideal para combinar con cualquier outfit."
+    },
+    {
+        "id": 9,
+        "name": "Buzo de algodon",
+        "price": 19,
+        "category": "abrigos",
+        "cardimg": "./IMG/buzodealgodon.png",
+        "descripcion": "Buzo de algodón súper suave y confortable, pensado para uso diario. Su material respirable y abrigado lo hace perfecto para días frescos."
+    },
+    {
+        "id": 10,
+        "name": "Campera de Jeans",
+        "price": 35,
+        "category": "abrigos",
+        "cardimg": "./IMG/camperadejeans.png",
+        "descripcion": "Campera de jean clásica, resistente y fácil de combinar. Un básico atemporal que suma estilo a cualquier conjunto, ideal para todo el año."
+    } ]

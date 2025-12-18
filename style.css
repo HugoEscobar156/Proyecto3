@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    background: rgba(14, 13, 12, 0.795);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1.title{
+    font-weight: 800;
+    text-align: center;
+    padding-bottom: 20px;
+    z-index: 1;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+li{
+    padding: 15px;
+}
+
+.productos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 350px;
+    height: 350px;
+    padding: 10px;
+    border: 2px solid #565656;
+    box-shadow: rgb(52, 44, 124) 0px 20px 30px -10px;
+    
+}
+
+.productos.card{
+background-color: rgb(178, 145, 214);
+cursor: pointer;
+}
+
+.productos.card:hover{
+    background-color: rgb(152, 90, 219);
+}
+
+.productos img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    padding: 10px;
+}
+
+.productos span{
+    font-weight: 800;
+    text-align: center;
+}
+
+.productos .precio{
+    color: rgb(19, 107, 19);
+    font-weight: 800;
+}
+
+.btnComprar{
+    background-color: blue;
+    color: #fff;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+.btnComprar:hover{
+    cursor: pointer;
+}
+
+#carrito{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+#carrito h3{
+    font-weight: 800;
+    text-decoration: underline #565656;
+}
+
+#cart-total{
+    color: rgb(0, 57, 0);
+}
